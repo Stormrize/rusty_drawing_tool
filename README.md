@@ -2,10 +2,7 @@
 
 A tiny, cross-platform drawing tool written in Rust. No GPU, no heavy framework — just a window, a pixel buffer, and good old CPU rendering.
 
-<!-- Screenshot goes here -->
-<!-- ![Rusty Drawing Tool in action](assets/screenshot.png) -->
-
----
+![screenshot](assets/screenshot.png)
 
 ## What is it?
 
